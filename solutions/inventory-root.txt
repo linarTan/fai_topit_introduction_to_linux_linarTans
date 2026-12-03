@@ -1,0 +1,160 @@
+Запуск: root
+=== info about host ===
+Thu Dec  3 11:05:34 AM MSK 2026
+haivan
+=== info about user ===
+root
+u1       seat0        2026-12-03 10:37 (:0)
+tla-1    sshd pts/0   2026-12-03 10:58 (10.0.2.2)
+=== info about pwd and ls ===
+/home/tla-1
+lab3_report.md
+lab3-transfer.txt
+PASSPORT
+script31
+script32
+script32.log
+script_passport_v2.sh
+script_passport_v3.sh
+=== Kernel and architecture ===
+Linux
+6.12.107+deb13-arm64
+aarch64
+Bitness: 64
+=== Operating system ===
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+=== CPU ===
+--- CPU model ---
+-
+A value of '-' means the VM does not expose the model.
+--- CPU frequency ---
+Not exposed by this VM.
+--- Logical processors ---
+1
+--- CPU caches ---
+Cache sizes are not exposed by this VM.
+--- CPU details and features ---
+Architecture:                            aarch64
+CPU op-mode(s):                          64-bit
+Byte Order:                              Little Endian
+CPU(s):                                  1
+On-line CPU(s) list:                     0
+Vendor ID:                               Apple
+Model name:                              -
+Model:                                   0
+Thread(s) per core:                      1
+Core(s) per cluster:                     1
+Socket(s):                               -
+Cluster(s):                              1
+Stepping:                                0x0
+BogoMIPS:                                48.00
+Flags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp flagm2 frint
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; CSV2, but not BHB
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+=== Memory ===
+MemTotal:        2012736 kB
+=== Motherboard ===
+# dmidecode 3.6
+/sys/firmware/efi/systab: SMBIOS entry point missing
+=== BIOS ===
+# dmidecode 3.6
+/sys/firmware/efi/systab: SMBIOS entry point missing
+=== PCI devices ===
+00:00.0 VGA compatible controller: VMware SVGA II Adapter (Fusion)
+00:01.0 System peripheral: InnoTek Systemberatung GmbH VirtualBox Guest Service
+00:02.0 Audio device: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) High Definition Audio Controller (rev 01)
+00:03.0 SCSI storage controller: Red Hat, Inc. Virtio 1.0 SCSI (rev 01)
+00:04.0 PCI bridge: Intel Corporation 82801 Mobile PCI Bridge (rev f2)
+00:06.0 USB controller: Intel Corporation 7 Series/C210 Series Chipset Family USB xHCI Host Controller
+00:08.0 Ethernet controller: Intel Corporation 82540EM Gigabit Ethernet Controller (rev 02)
+=== Пользователи ===
+root: UID=0; группы: root
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+nobody: UID=65534; группы: nogroup
+Последний вход: нет данных
+Последняя смена пароля: Sep 18, 2026
+vboxuser: UID=1000; группы: vboxuser sudo users
+Последний вход: нет данных
+Последняя смена пароля: Sep 18, 2026
+tla-1: UID=1001; группы: tla-1 sudo users
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+u1: UID=1002; группы: u1 users project
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+u2: UID=1003; группы: u2 users project
+Последний вход: нет данных
+Последняя смена пароля: Dec 02, 2026
+u3: UID=1004; группы: u3 users project
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+u4: UID=1005; группы: u4 users sec2read
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+u5: UID=1006; группы: u5 users sec2read
+Последний вход: нет данных
+Последняя смена пароля: Nov 30, 2026
+=== Параметры sshd ===
+permitrootlogin no
+PermitRootLogin no
+port 22
+port: явно не найдено в конфигурации
+logingracetime 30
+LoginGraceTime 30
+maxauthtries 2
+MaxAuthTries 2
+passwordauthentication no
+PasswordAuthentication no
+pubkeyauthentication yes
+PubkeyAuthentication yes
+=== Топ-5 процессов ===
+    PID    PPID USER     %MEM COMMAND
+    739     718 root      5.6 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+   1070     945 u1        2.7 xfdesktop
+   1052     945 u1        1.9 xfce4-panel
+   1078     945 u1        1.9 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+   1034     945 u1        1.7 xfwm4
+=== Подозрительные учётные записи ===
+Пустой пароль:
+UID 0, кроме root:
+=== Файлы с suid ===
+/usr/bin/chsh
+/usr/bin/chfn
+/usr/bin/umount
+/usr/bin/mount
+/usr/bin/passwd
+/usr/bin/pkexec
+/usr/bin/ntfs-3g
+/usr/bin/fusermount3
+/usr/bin/su
+/usr/bin/newgrp
+/usr/bin/gpasswd
+/usr/bin/sudo
+/usr/sbin/pppd

@@ -1,0 +1,34 @@
+#!/bin/bash
+
+if [ "$#" -ne 2 ]; then
+    echo "Использование: $0 количество начальный_номер" >&2
+    exit 1
+fi
+
+if [ "$EUID" -ne 0 ]; then
+    echo "Скрипт нужно запускать от root" >&2
+    exit 1
+fi
+
+if ! [[ "$1" =~ ^[0-9]+$ && "$2" =~ ^[0-9]+$ ]]; then
+    echo "Оба аргумента должны быть целыми неотрицательными числами" >&2
+    exit 1
+fi
+
+count=$((10#$1))
+start=$((10#$2))
+
+if [ "$count" -eq 0 ]; then
+    echo "Количество пользователей должно быть больше нуля" >&2
+    exit 1
+fi
+
+for ((n = start; n < start + count; n++)); do
+    username="u$n"
+
+    if id "$username" >/dev/null 2>&1; then
+        continue
+    fi
+    adduser --disabled-password --gecos "" "$username" || exit 1
+    printf '%s:%s\n' "$username" "DerParol$n" | chpasswd || exit 1
+done
