@@ -1,0 +1,249 @@
+[sudo] password for tla-1: 
+Sorry, try again.
+[sudo] password for tla-1: 
+NAME                        FSTYPE      FSVER    LABEL UUID                                   FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                                          
+├─sda1                                                                                                       
+├─sda2                      vfat        FAT16          AB18-FF54                               957.1M     1% /boot/efi
+├─sda3                      ext4        1.0            422ee90e-5870-428b-b235-b1dca6899031     11.9G    27% /
+└─sda4                      swap        1              4e0fe9b1-940b-4583-84c5-d28dd4c08ef9                  [SWAP]
+sdb                                                                                                          
+└─sdb1                      ext4        1.0            a73d737f-3186-4f9b-8c9b-6f19d52fcdfe                  
+sdc                                                                                                          
+└─sdc1                      LVM2_member LVM2 001       OhSE2k-EQDV-eEj4-9rES-mR5c-rXAh-TGqEv6                
+  └─gr01-lv_linear          ext4        1.0            6850dd20-e6d6-4688-9ce8-b55d918115b0      3.7G     0% /mnt/vol1
+sdd                                                                                                          
+└─sdd1                      LVM2_member LVM2 001       EW97zB-uqhC-G4Xq-7TrO-pPjZ-GATf-krU5Cs                
+  └─gr01-lv_linear          ext4        1.0            6850dd20-e6d6-4688-9ce8-b55d918115b0      3.7G     0% /mnt/vol1
+sde                                                                                                          
+└─sde1                      LVM2_member LVM2 001       deonxv-hQYK-1jhb-kGaR-9PHr-N2Xu-S2GGhp                
+  └─gr01-lv_linear          ext4        1.0            6850dd20-e6d6-4688-9ce8-b55d918115b0      3.7G     0% /mnt/vol1
+sdf                                                                                                          
+└─sdf1                      LVM2_member LVM2 001       ypUYag-XSgy-eyZI-ri79-NfUz-ZeJ9-Ye3JKB                
+  └─gr02-lv_stripe          ext4        1.0            00767b1a-65d7-475d-a55e-259e0466ac05      3.6G     0% /mnt/vol2
+sdg                                                                                                          
+└─sdg1                      LVM2_member LVM2 001       wMAfzU-Aa3n-DcXp-FpBE-7g5T-z30V-UTUqUN                
+  ├─gr03-lv_mirror_rmeta_1                                                                                   
+  │ └─gr03-lv_mirror        ext4        1.0            66ad697c-80bb-4583-9651-a59af8ab73ca    905.9M     0% /mnt/vol3
+  └─gr03-lv_mirror_rimage_1                                                                                  
+    └─gr03-lv_mirror        ext4        1.0            66ad697c-80bb-4583-9651-a59af8ab73ca    905.9M     0% /mnt/vol3
+sdh                                                                                                          
+└─sdh1                      LVM2_member LVM2 001       B1EcJL-Avgg-Umiq-yqFc-Ugve-VNfn-wwfsYU                
+  └─gr02-lv_stripe          ext4        1.0            00767b1a-65d7-475d-a55e-259e0466ac05      3.6G     0% /mnt/vol2
+sdi                                                                                                          
+└─sdi1                      LVM2_member LVM2 001       XtXhER-Ecen-Zuqx-PUW1-ryzI-lnWI-eVf2qP                
+  ├─gr03-lv_mirror_rmeta_0                                                                                   
+  │ └─gr03-lv_mirror        ext4        1.0            66ad697c-80bb-4583-9651-a59af8ab73ca    905.9M     0% /mnt/vol3
+  └─gr03-lv_mirror_rimage_0                                                                                  
+    └─gr03-lv_mirror        ext4        1.0            66ad697c-80bb-4583-9651-a59af8ab73ca    905.9M     0% /mnt/vol3
+sr0                                                                                                          
+[1mDisk /dev/sdh: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 75FEBAF2-CDE9-4841-ACDE-D0C60AA93854
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdh1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sdi: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 498938AE-E954-4862-9CA3-946AB90AB55B
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdi1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sdg: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: ECBEF14C-FD27-4860-B4EF-E559F1B384A1
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdg1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sdd: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: CCFAC2D3-8065-4FF3-8094-6132E8D1CDEF
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdd1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sdc: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 5C25F413-DFC5-48FB-BB21-2A7C33A1A1C9
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdc1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sdf: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 76F391CA-8D01-4517-B907-07856E03BCDD
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdf1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sde: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 4DAD2B4C-35F6-4D94-B2E4-7891A82EF29F
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sde1   2048 4192255 4190208   2G Linux LVM
+
+
+[1mDisk /dev/sda: 20 GiB, 21474836480 bytes, 41943040 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 4E951900-0836-4912-9D82-87926C5AB4D8
+
+[1mDevice    [0m [1m   Start[0m [1m     End[0m [1m Sectors[0m [1m Size[0m [1mType[0m
+/dev/sda1      2048    34815    32768   16M Linux filesystem
+/dev/sda2     34816  2015231  1980416  967M EFI System
+/dev/sda3   2015232 39761919 37746688   18G Linux filesystem
+/dev/sda4  39761920 41940991  2179072    1G Linux swap
+
+
+[1mDisk /dev/sdb: 2 GiB, 2147483648 bytes, 4194304 sectors
+[0mDisk model: HARDDISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: C519FC86-C3B3-4038-92DD-292678500E0D
+
+[1mDevice    [0m [1mStart[0m [1m    End[0m [1mSectors[0m [1mSize[0m [1mType[0m
+/dev/sdb1   2048 4192255 4190208   2G Linux filesystem
+
+
+[1mDisk /dev/mapper/gr01-lv_linear: 4 GiB, 4294967296 bytes, 8388608 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+[1mDisk /dev/mapper/gr02-lv_stripe: 3.99 GiB, 4286578688 bytes, 8372224 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 65536 bytes / 131072 bytes
+
+
+[1mDisk /dev/mapper/gr03-lv_mirror_rmeta_0: 4 MiB, 4194304 bytes, 8192 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+[1mDisk /dev/mapper/gr03-lv_mirror_rimage_0: 1 GiB, 1073741824 bytes, 2097152 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+[1mDisk /dev/mapper/gr03-lv_mirror: 1 GiB, 1073741824 bytes, 2097152 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+[1mDisk /dev/mapper/gr03-lv_mirror_rmeta_1: 4 MiB, 4194304 bytes, 8192 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+[1mDisk /dev/mapper/gr03-lv_mirror_rimage_1: 1 GiB, 1073741824 bytes, 2097152 sectors
+[0mUnits: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+  PV         VG   Fmt  Attr PSize  PFree   
+  /dev/sdc1  gr01 lvm2 a--  <2.00g 1020.00m
+  /dev/sdd1  gr01 lvm2 a--  <2.00g       0 
+  /dev/sde1  gr01 lvm2 a--  <2.00g 1016.00m
+  /dev/sdf1  gr02 lvm2 a--  <2.00g       0 
+  /dev/sdg1  gr03 lvm2 a--  <2.00g 1016.00m
+  /dev/sdh1  gr02 lvm2 a--  <2.00g       0 
+  /dev/sdi1  gr03 lvm2 a--  <2.00g 1016.00m
+  VG   #PV #LV #SN Attr   VSize  VFree 
+  gr01   3   1   0 wz--n- <5.99g <1.99g
+  gr02   2   1   0 wz--n-  3.99g     0 
+  gr03   2   1   0 wz--n-  3.99g  1.98g
+  LV                   VG   Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert Devices                                    
+  lv_linear            gr01 -wi-ao---- 4.00g                                                     /dev/sdd1(0)                               
+  lv_linear            gr01 -wi-ao---- 4.00g                                                     /dev/sde1(0)                               
+  lv_linear            gr01 -wi-ao---- 4.00g                                                     /dev/sdc1(0)                               
+  lv_stripe            gr02 -wi-ao---- 3.99g                                                     /dev/sdf1(0),/dev/sdh1(0)                  
+  lv_mirror            gr03 rwi-aor--- 1.00g                                    100.00           lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] gr03 iwi-aor--- 1.00g                                                     /dev/sdi1(1)                               
+  [lv_mirror_rimage_1] gr03 iwi-aor--- 1.00g                                                     /dev/sdg1(1)                               
+  [lv_mirror_rmeta_0]  gr03 ewi-aor--- 4.00m                                                     /dev/sdi1(0)                               
+  [lv_mirror_rmeta_1]  gr03 ewi-aor--- 4.00m                                                     /dev/sdg1(0)                               
+Filesystem                 Type      Size  Used Avail Use% Mounted on
+udev                       devtmpfs  923M     0  923M   0% /dev
+tmpfs                      tmpfs     197M  976K  196M   1% /run
+/dev/sda3                  ext4       18G  4.7G   12G  29% /
+tmpfs                      tmpfs     983M     0  983M   0% /dev/shm
+efivarfs                   efivarfs  256K   11K  245K   5% /sys/firmware/efi/efivars
+tmpfs                      tmpfs     5.0M     0  5.0M   0% /run/lock
+tmpfs                      tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs                      tmpfs     983M  4.0K  983M   1% /tmp
+/dev/sda2                  vfat      967M  9.6M  958M   1% /boot/efi
+/dev/mapper/gr01-lv_linear ext4      3.9G  800K  3.7G   1% /mnt/vol1
+/dev/mapper/gr02-lv_stripe ext4      3.9G  1.1M  3.7G   1% /mnt/vol2
+tmpfs                      tmpfs     197M   80K  197M   1% /run/user/106
+tmpfs                      tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                      tmpfs     197M   76K  197M   1% /run/user/1001
+/dev/mapper/gr03-lv_mirror ext4      974M  284K  906M   1% /mnt/vol3
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a
+# device; this may be used with UUID= as a more robust way to name devices
+# that works even if disks are added and removed. See fstab(5).
+#
+# systemd generates mount units based on this file, see systemd.mount(5).
+# Please run 'systemctl daemon-reload' after making changes here.
+#
+# <file system> <mount point>   <type>  <options>       <dump>  <pass>
+# / was on /dev/sda3 during installation
+UUID=422ee90e-5870-428b-b235-b1dca6899031 /               ext4    errors=remount-ro 0       1
+# /boot/efi was on /dev/sda2 during installation
+UUID=AB18-FF54  /boot/efi       vfat    umask=0077      0       1
+# swap was on /dev/sda4 during installation
+UUID=4e0fe9b1-940b-4583-84c5-d28dd4c08ef9 none            swap    sw              0       0
+/dev/sr0        /media/cdrom0   udf,iso9660 user,noauto     0       0
+/dev/mapper/gr01-lv_linear /mnt/vol1 ext4 defaults,nofail 0 2
+/dev/mapper/gr02-lv_stripe /mnt/vol2 ext4 defaults,nofail 0 2
+/dev/mapper/gr03-lv_mirror /mnt/vol3 ext4 defaults,nofail 0 2
+RAID1 test
