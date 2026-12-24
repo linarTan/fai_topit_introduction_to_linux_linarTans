@@ -1,0 +1,17 @@
+#!/bin/bash
+
+calc() {
+    for ((i = 0; i < 100; i++)); do
+        echo 'scale=10; 1.23456789 * 1.23456789' | bc > /dev/null
+    done
+}
+
+start=$(date +%s%N)
+calc
+finish=$(date +%s%N)
+
+elapsed_ns=$((finish-start))
+elapsed=$(echo "scale=9; $elapsed_ns / 1000000000" | bc)
+flops=$(echo "scale=2; 100 / $elapsed" | bc)
+echo "Time: $elapsed"
+echo "Flops: $flops"

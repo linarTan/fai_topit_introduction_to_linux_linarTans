@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [ "$#" -ne 3 ]; then
+    echo "Pls provide 3 arguments"
+    exit 1
+fi
+
+case "$2" in
+    h) head -n "$3" "$1" 2>/dev/null ;;
+    t) tail -n "$3" "$1" 2>/dev/null ;;
+    *) echo "Invalid syntax"
+esac
+

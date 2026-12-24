@@ -1,0 +1,12 @@
+#!/bin/bash
+
+count=0
+
+while read -r number; do
+    count=$((count+1))
+
+    if [ $((number % 2)) = 0 ]; then
+        break
+    fi
+done
+echo "$count" 

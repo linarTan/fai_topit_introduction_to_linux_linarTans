@@ -1,0 +1,25 @@
+#!/bin/bash
+
+for program in nano vi links; do
+    if ! which "$program" > /dev/null 2>&1; then
+        echo "Proggram is not found: $program"
+        exit 1
+    fi
+done
+
+while true; do
+    echo "1. Open nano"
+    echo "2. Open vi"
+    echo "3. Open links"
+    echo "4. Exit"
+
+    read -r choice || break
+
+    case "$choice" in
+        1) nano ;;
+        2) vi ;;
+        3) links ;;
+        4) break ;;
+        *) echo "Invalid choice" ;;
+    esac
+done

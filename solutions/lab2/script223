@@ -1,0 +1,14 @@
+#!/bin/bash 
+
+result=""
+separator=""
+
+while IFS= read -r line; do
+    if [ "$line" = "q" ]; then
+        break
+    fi
+    result="${result}${separator}${line}"
+    separator=" "
+done
+
+echo "$result"
