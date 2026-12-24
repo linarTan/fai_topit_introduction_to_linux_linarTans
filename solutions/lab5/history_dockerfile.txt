@@ -1,0 +1,8 @@
+IMAGE          CREATED        CREATED BY                                      SIZE      COMMENT
+9bb2fb7de1d4   1 second ago   CMD ["/bin/bash"]                               0B        buildkit.dockerfile.v0
+<missing>      1 second ago   RUN /bin/sh -c apt-get update && apt-get ins…   2.78MB    buildkit.dockerfile.v0
+<missing>      8 days ago     /bin/sh -c #(nop)  CMD ["/bin/bash"]            0B        
+<missing>      8 days ago     /bin/sh -c #(nop) ADD file:4083c8fc46a7ac99a…   110MB     
+<missing>      8 days ago     /bin/sh -c #(nop)  LABEL org.opencontainers.…   0B        
+<missing>      8 days ago     /bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH     0B        
+<missing>      8 days ago     /bin/sh -c #(nop)  ARG RELEASE                  0B        

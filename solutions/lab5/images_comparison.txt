@@ -1,0 +1,6 @@
+IMAGE                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest      8c1bdbe92e92       22.6kB         10.3kB        
+my-ubuntu:1.0           9bb2fb7de1d4        143MB         29.6MB        
+my_ubuntu_nano:latest   774cadc6cad6        262MB         75.9MB        
+nginx:latest            d7651a0bea49        262MB         65.2MB        
+ubuntu:latest           a8417def3fc3        181MB         44.9MB        

@@ -1,0 +1,9 @@
+IMAGE          CREATED                  CREATED BY                                      SIZE      COMMENT
+774cadc6cad6   Less than a second ago   /bin/bash                                       49.8MB    
+a8417def3fc3   4 weeks ago              umoci raw add-layer --image /home/buildd/roc…   12.3kB    Add rock control metadata
+<missing>      4 weeks ago              umoci config --image /home/buildd/rockcraft-…   0B        Set annotations
+<missing>      4 weeks ago              umoci config --image /home/buildd/rockcraft-…   0B        Set labels
+<missing>      4 weeks ago              umoci config --image /home/buildd/rockcraft-…   0B        Set default PATH for bare-based rock
+<missing>      4 weeks ago              umoci config --image /home/buildd/rockcraft-…   0B        Set default commands
+<missing>      4 weeks ago              umoci config --image /home/buildd/rockcraft-…   0B        Set entrypoint
+<missing>      4 weeks ago              umoci raw add-layer --image /home/buildd/roc…   136MB     
